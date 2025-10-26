@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Özür Sitesi</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+    background: pink url('https://i.imgur.com/4AiXzf8.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+  }
+  .message {
+    border: 2px solid white;
+    padding: 15px;
+    margin: 15px auto;
+    width: 300px;
+    border-radius: 12px;
+    background-color: rgba(255,0,0,0.3);
+  }
+  img.heart { width: 50px; }
+</style>
+</head>
+<body>
+
+<h1>Özür Mesajları ❤️</h1>
+
+<div id="secret" style="display:none;">
+  <div class="message">
+    <img class="heart" src="https://i.imgur.com/0j7K3Qp.png" alt="Kalp">
+    <p>Sevgili Merye, seni kırdığım için özür dilerim 😔</p>
+  </div>
+</div>
+
+<p>Mesajı görmek için şifreyi gir:</p>
+<input type="password" id="password">
+<button onclick="checkPassword()">Göster</button>
+
+<audio autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function checkPassword() {
+  const pw = document.getElementById('password').value;
+  if(pw === 'merye123') {
+    document.getElementById('secret').style.display = 'block';
+  } else {
+    alert('Şifre yanlış 😢');
+  }
+}
+</script>
+
+</body>
+</html>
